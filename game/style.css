@@ -1,0 +1,40 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #404040;
+  color: white;
+  font-size: 6em;
+}
+
+#pts {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  top: 10px;
+}
+
+#life {
+  position: absolute;
+  top: 2.5em;
+  color: #ee4747;
+  font-size: 0.5em;
+}
+
+#bar {
+  width: 100%;
+  height: 10px;
+  position: absolute;
+  bottom: 0;
+  background-color: #ee4747;
+  transition: all 60s linear;
+}
